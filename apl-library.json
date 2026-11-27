@@ -1,0 +1,16 @@
+{
+  "name": "sqlite3",
+  "version": "1.0.0",
+  "title": "مكتبة sqlite3 للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (sqlite3).",
+  "entry": "sqlite3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlite3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlite3"
+}
