@@ -77,5 +77,5 @@ SQLITE3_HELP = [
 ]
 
 IMPORT_NAME = "sqlite3"
-IMPORT_CHECK = "sqlite3\."
+IMPORT_CHECK = r"sqlite3\."
 IMPORT_STATEMENT = "import sqlite3"
