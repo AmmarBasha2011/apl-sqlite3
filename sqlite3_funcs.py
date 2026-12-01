@@ -6,10 +6,7 @@ Full SQLite3 wrapper with Arabic keywords
 SQLITE3_FUNCS = {
     # الاتصال بقاعدة البيانات
     "افتح_قاعدة": "sqlite3.connect",
-    
-    # المؤشر (Cursor)
-    "مؤشر": "cursor",
-    "أنشئ_مؤشر": "connection.cursor",
+    "اتصل_قاعدة": "sqlite3.connect",
     
     # تنفيذ الاستعلامات
 
@@ -33,6 +30,7 @@ SQLITE3_FUNCS = {
 
 SQLITE3_METHODS = {
     "مؤشر": "cursor",
+    "أنشئ_مؤشر": "cursor",
     "نفذ": "execute",
     "نفذ_استعلام": "execute",
     "نفذ_كثير": "executemany",
