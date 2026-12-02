@@ -20,10 +20,6 @@ SQLITE3_FUNCS = {
     # الإغلاق
 
     
-    # خصائص الاتصال
-    "صف_مصنع": "connection.row_factory",
-    "نص_مصنع": "connection.text_factory",
-    "عزل_مستوى": "connection.isolation_level",
     
     # الدوال المساعدة
 }
@@ -46,6 +42,15 @@ SQLITE3_METHODS = {
     "أغلق_اتصال": "close",
 }
 
+# خصائص الاتصال (بعد نقطة، بدون أقواس): اتصال.صف_مصنع = ...
+SQLITE3_PROPS = {
+    "صف_مصنع": "row_factory",
+    "نص_مصنع": "text_factory",
+    "عزل_مستوى": "isolation_level",
+}
+
+SQLITE3_PROP_PATTERN = r"\.(" + "|".join(sorted(SQLITE3_PROPS.keys(), key=len, reverse=True)) + r")(?![\w\u0600-\u06FF])"
+
 SQLITE3_METHOD_PATTERN = r"\.(" + "|".join(sorted(SQLITE3_METHODS.keys(), key=len, reverse=True)) + r")\s*\("
 
 SQLITE3_PATTERN = r"(?<!\w)(" + "|".join(sorted(SQLITE3_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
@@ -61,6 +66,7 @@ SQLITE3_HELP = [
     "نفذ('استعلام')        - تنفيذ استعلام",
     "نفذ_استعلام('استعلام') - تنفيذ استعلام",
     "نفذ_كثير('استعلام', بيانات) - تنفيذ كثير",
+    "نفذ_سكريبت('سكريبت')   - تنفيذ سكريبت SQL",
     "# === الجلب ===",
     "جلب_واحد()            - جلب صف واحد",
     "جلب_الكل()            - جلب كل الصفوف",
@@ -70,7 +76,12 @@ SQLITE3_HELP = [
     "احفظ_قاعدة()                 - حفظ التغييرات",
     "تراجع()               - تراجع عن التغييرات",
     "# === الإغلاق ===",
-    "أغلق()                - إغلاق الاتصال",
+    "أغلق_اتصال()          - إغلاق الاتصال",
+    "أغلق_مؤشر()           - إغلاق المؤشر",
+    "# === الخصائص (بعد نقطة) ===",
+    "اتصال.صف_مصنع         - row_factory",
+    "اتصال.نص_مصنع         - text_factory",
+    "اتصال.عزل_مستوى       - isolation_level",
     "أغلق_قاعدة()          - إغلاق قاعدة البيانات",
 ]
 
