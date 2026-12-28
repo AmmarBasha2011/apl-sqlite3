@@ -35,7 +35,7 @@ SQLITE3_METHODS = {
     "جلب_الكل": "fetchall",
     "جلب_عدد": "fetchmany",
     "أغلق_مؤشر": "close",
-    "تأكد": "commit",
+    "تأكيد_قاعدة": "commit",
     "احفظ_قاعدة": "commit",
     "تراجع": "rollback",
     "أغلق_قاعدة": "close",
